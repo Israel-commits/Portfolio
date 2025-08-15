@@ -1,0 +1,134 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+background-color: #5A855F;
+}
+header {
+  background-color: #fff;
+  padding: 1rem 2rem;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+}
+
+.logo img {
+    padding-left: 50px;
+  height: 40px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-family: 'inter';
+  font-weight: 400;
+}
+.nav-links .active{
+    color: #6B8E23;
+    font-family: 'inter';
+    font-weight: 700;
+}
+main{
+    background-color: #DBEFBC;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100vh;
+    padding: 6rem;
+}
+.hero-txt h1{
+    margin-bottom: 20px;
+    font-family: 'manrope';
+    font-size: 60px;
+    font-weight: bold;
+}
+.hero-txt span{
+    color: #6B8E23;
+    font-family: 'inter';
+}
+.hero-txt p{
+    margin-bottom: 50px;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'manrope';
+    line-height: 1.6;
+}
+.btn-txt{
+    margin-bottom: 80px;
+}
+.btn-txt a{
+    text-decoration: none;
+    margin-bottom: 40px;
+}
+.primary{
+    background-color: #6B8E23;
+    padding: 8px;
+    font-family: 'inter';
+    border-radius: 10px;
+    font-size: 18px;
+    color: #fff;
+    box-shadow: rgba(255, 255, 255, 0.1);
+    margin-right: 30px;
+}
+.secondary{
+    background-color: #5f634f;
+    padding: 8px;
+    border-radius: 10px;
+    font-family: 'inter';
+    font-size: 18px;
+    color: #fff;
+     box-shadow: rgba(255, 255, 255, 0.1);
+}
+.hero-img .imgBox{
+    position: relative;
+    width: 32vw;
+    height: 32vw;
+    border-radius: 50px;
+    padding: 5px;
+    overflow: hidden;
+}
+.hero-img .imgBox .img-item{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: #5A855F;
+    border-radius: 50px;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+.hero-img .imgBox .img-item img{
+    position: absolute;
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #e2fadb;
+    height: 100vh;
+}
