@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #DBEFBC;
+    font-family: 'inter';
+}
+
+header {
+  background-color: #DBEFBC;
+  padding: 1rem 2rem;
+  position: fixed;
+  width: 100%;
+  z-index: 100;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+    position: relative;
+}
+.logo img {
+    padding-left: 50px;
+    height: 40px;
+}
+.logo::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: #6B8E23;
+    animation: showRight 1s ease forwards;
+    animation-delay: .4s;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  padding-right: 80px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 400;
+  position: relative;
+  padding: 5px 0;
+}
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #6B8E23; 
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s ease-out;
+}
+.nav-links a:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+.nav-links .active{
+    color: #6B8E23;
+    font-weight: 700;
+}
+.nav-links a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: #DBEFBC;
+    animation: showRight 1s ease forwards;
+    animation-delay: 1s;
+}
+.nav-links a:hover::before {
+    width: 100%;
+}
+.dropdown-menu {
+    position: absolute;
+    background-color: #fff;
+    padding: 10px 20px;
+    color: #333;
+    display: none;
+}
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+.dropdown-menu ul li {
+    list-style: none;
+    margin-bottom: 1rem;
+}
+.dropdown-menu ul li a {
+    font-size: .8rem;
+}
+.hamburger {
+    display: none;
+}
+
+
+.brand {
+    padding: 10rem 6rem;
+}
+
+.showcase {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    gap: 20px;
+}
+
+.heading-txt h3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.heading-txt p {
+    text-align: center;
+    font-size: .8rem;
+    margin-bottom: 20px;
+}
+
+.card-bx {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    padding: 0 1rem 2rem;
+    border: 1px solid #6B8E23;
+    width: 16rem;
+    height: 16rem;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    animation: slide-down .5s ease-in linear;
+}
+
+.card-bx img {
+    width: 15rem;
+    height: 12rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.card-bx h2 {
+    font-size: 1rem;
+    color: #6B8E23;
+    margin-bottom: 20px;
+}
+
+.card-bx p {
+    text-align: center;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.card-bx a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.card-bx a .fa-solid {
+    color: #6B8E23;
+}
+/* keyframes */
+@keyframes showRight {
+    100% {
+        width: 0;
+    }
+}
+@keyframes spin {
+    0% {transform: rotate(0deg); }
+    100% {transform: rotate(360deg); }
+}
+@keyframes slideIn {
+    from {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(-10px);
+    opacity: 1;
+  }
+}
+@keyframes slide {
+    from {
+    transform: translateX(-10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(10px);
+    opacity: 1;
+  }
+}
+
+/* ================= RESPONSIVE STYLES ================= */
+
+/* Mobile phones */
+@media (max-width: 768px) {
+  /* header + nav */
+  header {
+    position: static;
+    justify-content: space-between;
+    overflow: hidden;
+  }
+  .hamburger {
+    display: block;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #333;
+  }
+
+  #toggle {
+    display: none;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #DBEFBC;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    padding: 2rem 1rem;
+    gap: 1.2rem;
+    z-index: 99;
+  }
+
+  #toggle:checked ~ .nav-links {
+    display: flex;
+}
+
+.brand {
+    padding: 3rem 4rem;
+}
+
+
+.showcase {
+    flex-direction: column;
+}
+
+.heading-txt {
+    text-align: center;
+}
+
+.heading-txt h3 {
+    font-size: 1.2rem;
+}
+
+.heading-txt p {
+    font-size: .7rem;
+}
+}

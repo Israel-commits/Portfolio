@@ -15,10 +15,22 @@
     <div class="logo">
       <img src="/images/Mintpixel studio.png" alt="Mintpixel Studio Logo">
     </div>
+    <label for="toggle" class="hamburger">&#9776;</label>
+    <input type="checkbox" id="toggle" hidden>
     <ul class="nav-links">
       <li><a href="#" class="active">Home</a></li>
       <li><a href="#About">About</a></li>
-      <li><a href="#Portfolio">Portfoflio</a></li>
+      <li class="dropdown">
+        <a href="#Portfolio">Portfolio <i class="fa-solid fa-caret-down"></i></a>
+
+        <div class="dropdown-menu">
+          <ul>
+            <li><a href="branding.html">Branding & Logo Design</a></li>
+            <li><a href="websites.html">Website Design & <br> Development</a></li>
+            <li><a href="social-media.html">Graphic Design & <br> Social Media Branding</a></li>
+          </ul>
+        </div>
+      </li>
       <li><a href="#Skills">Skills</a></li>
       <li><a href="#Service">Service</a></li>
       <li><a href="#Contact">Contact</a></li>
@@ -40,10 +52,10 @@
             </div>
             <div class="social-icons">
               <div class="accounts">
-                <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
-                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/mintpixelstudio1/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://x.com/mpxdesign01"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://www.linkedin.com/in/israel-fidelis-627714179/"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="wa.me/2349015293248"><i class="fa-brands fa-whatsapp"></i></a>
               </div>
             </div>
     </div>
@@ -57,7 +69,7 @@
     </div>
 </main>
 
-<section class="about">
+<section class="about" id="About">
   <h2>About <span>Me</span></h2>
 <div class="abt-img">
   <span class="circle-spin"></span>
@@ -76,8 +88,8 @@
      </div>
 </div>
 </section>
-<!-- our services -->
-  <section class="services">
+ <!-- our services -->
+  <section class="services" id="Service">
     <h3>Our <span>Services</span></h3>
     <p>Creative solutions designed to elevate your brand and captivate your audience.</p>
     <div class="gridBox">
@@ -88,9 +100,9 @@
         <h4>Branding & Logo Design</h4>
         <span>01</span>
         <p>Your brand deserves more than just a symbol, <br>it needs a story. 
-          I craft unique, memorable logos and full brand 
+          I craft unique, memorable logos & full brand 
           identities that reflect your vision, values,<br> 
-          and style, ensuring your business stands out in today’s crowded 
+          & style, ensuring your business stands out in today’s crowded 
           market.</p>
       </div>
       <div class="service-box">
@@ -126,19 +138,9 @@
       </div>
       
     </div>
-    <div class="service-boxB">
-      <div class="circle">
-        <i class="fa-solid fa-chart-simple"></i>
-      </div>
-        <h4>Digital Marketing Assets</h4>
-        <span>05</span>
-        <p>Need banners, ads, or campaign graphics that convert? 
-          I create high-quality marketing materials that not only grab 
-          attention but also encourage action, driving growth for your business.</p>
-      </div>
   </section>
 <!-- skils -->
- <section class="skills">
+ <section class="skills" id="Skills">
   <h2>My  <span>Skills</span></h2>
   <div class="skills-row">
     <div class="skills-column">
@@ -189,24 +191,24 @@
 
  </section>
  <!-- contact form section -->
-  <section class="contact">
+  <section class="contact" id="Contact">
     <h3>Contact <span>Me</span></h3>
     <div class="formCont">
       <div class="form-input">
         <form class="contact-form">
   <div class="form-group">
     <label for="name">Full Name</label>
-    <input type="text" id="name" name="name" required />
+    <input type="text" id="name" name="name" autocomplete="name" required>
   </div>
 
   <div class="form-group">
     <label for="email">Email Address</label>
-    <input type="email" id="email" name="email" required />
+    <input type="email" id="email" name="email" autocomplete="email" required>
   </div>
 
   <div class="form-group">
     <label for="subject">Subject</label>
-    <input type="text" id="subject" name="subject" />
+    <input type="text" id="subject" name="subject">
   </div>
 
   <div class="form-group">
@@ -217,10 +219,10 @@
   <button type="submit" class="action">Send Message</button>
   <div class="contact-icons">
   <div class="accounts">
-                <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
-                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/mintpixelstudio1/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://x.com/mpxdesign01"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://www.linkedin.com/in/israel-fidelis-627714179/"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="wa.me/2349015293248"><i class="fa-brands fa-whatsapp"></i></a>
               </div>
 </div>
 </form>
@@ -228,15 +230,52 @@
       </div>
     </div>
   </section>
-  <!-- footer -->
-   <footer>
-    <div class="copyItems">
-
-    </div>
-    <div class="top">
-      
+  
+    <footer>
+    <div class="footerTop">
+      <div class="top">
+      <img src="/images/Mintpixel studio.png" alt="">
+      <p>Crafting timeless designs for brands.</p>
+      </div>
+      <div class="top">
+      <h2>Quick Links</h2>
+      <ul>
+      <li><a href="#" class="active">Home</a></li>
+      <li><a href="#About">About</a></li>
+      <li><a href="#Portfolio">Portfoflio</a></li>
+      <li><a href="#Skills">Skills</a></li>
+      <li><a href="#Service">Service</a></li>
+      <li><a href="#Contact">Contact</a></li>
+    </ul>
+      </div>
+      <div class="top">
+      <h2>Contact</h2>
+      <div class="email">
+        <i class="fa-solid fa-envelope"></i>
+      </div>
+      <div class="call">
+        <i class="fa-solid fa-phone-volume"></i>
+      </div>
+      <div class="location">
+        <i class="fa-solid fa-location-dot"></i>
+      </div>
+      </div>
+      <div class="top">
+      <h2>Connect with Me!</h2>
+      <div class="footer-connect">
+        <a href="https://www.instagram.com/mintpixelstudio1/"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://x.com/mpxdesign01"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://www.linkedin.com/in/israel-fidelis-627714179/"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="wa.me/2349015293248"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+      </div>
     </div>
    </footer>
+   <div class="footerBottom">
+    <div class="copyItem">
+      <h3>&copy; 2025 <span>Mintpixelstudio.</span> All Rights Reserved.</h3>
+    </div>
+   </div>
 <script src="scripts.js"></script>
 </body>
 </html>
