@@ -745,6 +745,13 @@ footer {
     justify-content: center;
     gap: 20px;
 }
+.cnt-icons {
+    display: flex;
+}
+.top{
+    display: flex;
+    flex-direction: column;
+}
 .email, .call, .location {
     width: 30px;
     height: 30px;
@@ -842,6 +849,15 @@ footer {
   #toggle:checked ~ .nav-links {
     display: flex;
 }
+
+.dropdown-menu {
+    z-index: 1000;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
 
 /* hero */
 .hero {

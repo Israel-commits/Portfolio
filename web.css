@@ -253,6 +253,14 @@ nav {
     display: flex;
 }
 
+.dropdown-menu {
+    z-index: 1000;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
 .brand {
     padding: 3rem 4rem;
 }
