@@ -330,10 +330,11 @@ main{
     font-weight: 800;
 }
 .abt-img {
-    width: 150px;
-    height: 150px;
+    width: 200px;
+    height: 200px;
     border-radius: 50%;
-    background-color: #fff;
+    background-image: url(images/abt-img.png);
+    background-size: cover;
     display: flex;
     align-items: center;
     justify-content: center;
